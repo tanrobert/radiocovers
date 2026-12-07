@@ -9407,7 +9407,16 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/893f69552a15b3a2264c1001cba74631/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Circus (UK)": [],
+  "Circus (UK)": [
+    {
+      "albumName": "meta/morphose",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1bcb7fd87c0d55e4852d148ec6907de9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Summer Blooms Without You",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/75d62061af859e09dbf5bc65efde4789/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Circus": [
     {
       "albumName": "Tone & Harmony",
@@ -10455,7 +10464,400 @@
     }
   ],
   "Classic Rock - Barry Manilow": [],
-  "Classic Rock - Barry White": [],
+  "Classic Rock - Barry White": [
+    {
+      "albumName": "Penthouse Flashback Series : John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8a4889711c0b04f5f3b8cca37d0f3ea0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Acoustic Sunrise",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/842fe06fdc10e3bbf10abc55f41fc6ec/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "1000 Volts (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e8f68dc2a15dda488b2d932a5762d910/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Night of Love",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f8625c4c22cb412e2ec228356d2d000f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "20 Golden Love Songs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/35adb0262ce5d59bf532b3cd49349651/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Back in Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cb443286f2de61c76b05e13f4e426c43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Artist Collection - John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/343b195a551f966fc771fbbc78d29b95/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "In Concert (Back To Back Reggae: Jimmy Cliff & John Holt Collection)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/42645a1d6eea06b28992a92fac03e412/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Pama Years: John Holt - Classic Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/aeaae11f4900cdec4f67bbd0347642fc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Best Of John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/20685edd815c13b76cdc7e0ec692c840/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The John Holt Greatest Hits Collection",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/75dcc2a2e5a09e8090b2fd99a4b97f35/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jackpot Presents John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a25bb5a64671535b84c310a4768df146/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Originals: John Holt, Pat Rhoden & The Charmers",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/114322529d328f2f374a36a0fc312d6e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Welcome Home",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a690712c142eb515a94ed78bbcd7fa67/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Greatest Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/344681c26283c24a8fafc783fb117649/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt in Symphony with the Royal Philharmonic Orchestra",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9764d97ad73a10af620e8d4ac1cd40bf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Legends",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5ec580d343fc87d9e64f7ff115f0ecae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Legends: John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b0c08b7e922c89820a4e792c8d08df63/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Wild Fire",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/777a934d7120bb4b12e5bc7528051c93/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Selects Reggae",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0fde509bdfc6068b81a571cf48448cd0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Shame The Devil",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6f72b5dd01c8510870e73c93a947de84/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "King of the Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3ad3b02c1eb49fe3751505a587864088/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Aggrovators Present John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f3ec79b32e96dff04ca240a51aa9b249/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Say No More",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dcbdc178096336116d15c288085a8116/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Electrified, Vol. 3",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2df9d90bd2e996ea4049f4762edebc18/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "More Fire",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b870149faef2f43228bb2eae1d3a0f42/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Master",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/073d4ef1a931b76a44ac7da195aa409d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vols. 2 & 3: 2000 & 3000 Volts of Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/174b227062faacf7e07a310e56b3f8ad/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Electrified",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c9b5fdd9901ce13da8e9028896d1e26b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "500 Volts of Dub",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2a96e4923a7a7e176131fe15bcbc3f03/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "4000 Volts of Holt: The Classic Albums Collection",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/42b8529a5c6c3420100a67c149e2e027/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "In The Midnight Hour",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ed166e91e8ec6feca583854150656df7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Memories By The Score Vol. 4",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1f4bae10e12b136b861cb9697a8a2d2c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Memories By The Score Vol. 5",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fa18dab80c8231057968bb436e9c57a4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Memories By The Score Vol. 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d83fc5ec6702b24f905f2a26b9d38aae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Memories By The Score Vol. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/433093f8b16ebd138d39d228d3a7678e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt - White Christmas",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f30d8152cf6ea93196d749558b455930/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Early Years (Platinum Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3708dd6d56b676c9cb5dd9ef597dcba3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Tide Is High",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3f5b53714a62128c5a9987aac6c50c43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Meets Aggrovators and King Tubby",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/961181a87f5f22f227217282c132c912/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Trojan Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1351a9d825c9a7ed1d0a8da30b9f3b21/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/93e0a9250249a46081bc48d088cd172a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Early Years",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/902a439436ecc74a8bf14a55322da260/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sound Box Essentials (Platinum Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a3a4e4fee98d374204daae6d60a9b5ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Oh Girl",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/beaaa757f68fd354ad7016955b7f4a51/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Showcase Platinum Edition",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cc585675effa365312b2fcc8177e5eec/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Legend (Platinum Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e9bf791d5e28ef007b9caa278f014822/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Sings Studio 1 Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/43a5c2170adc4436c6b0694d19d857a0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Three Wise Men, Vol. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8f5a3bceb3d947082b545884d2ae2da2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Black Label Reggae-John Holt-Vol. 7",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f453bffa5bbbda329a3812af8c8843d7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "In Demand",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6ba55fd304142e62256165db875573b6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Superstar",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/766ec807257450ae51f6739b6fc6808d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The All Time Greatest Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8727e71d4db725204c67361228e5b54a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "500 Volts Of Dub",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/30fa5dc9cf4aabf6d7528606bb3a05d5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stick By Me",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/15e51b3cae2fd7516049537dcf070885/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Wolf & Leopard",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5838616f594db7a5db75e2012f0a36ec/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "20 Love Songs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3f0ecf5deac56c0fc1f49f7c929e51ae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential John Holt & Dubs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1358694715fa716a7bb1e893ed4b54fc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sons of Jamaica - John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2496337ebd009d1777c6394116feca42/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Legend",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d661afc5986e98fd0ffb16e907e6cd02/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Showcase",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dcffca3025ff636b664723418be2af4f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Reggae Artist Gallery",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/48399f14d6ef0f3a245732b88836055a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt's Big Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b67e958711065a23840c0070d680dc64/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "40 Greatest Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b67e958711065a23840c0070d680dc64/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fistful of Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9e20e7aedcd12d4885b1b01ea5a8cdc4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Whole Lotta Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c4f6c93ccc94d6a2e5e9c3ab6181a705/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Mafia & Fluxy Presents: Reggae Heights Featuring John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/36476f1b7a6d8581b9128c7b979110df/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kiss And Say Goodbye",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b9486c3165a0f41d9ceceeeba682e2af/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt's Let Your Love Flow",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/31c91df269d4132befc3e2472eb3703c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "I Can't Get You Off My Mind",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/261aacb92131b42d604a2cd300845bef/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best of John Holt Gold",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b6b7db13a0397bf43621d9cc50feed77/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt Pure Lovers Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8894607cb089f2618345888a8b0adb69/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Born Free",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1e69147040697a3b625928e1c7376b0e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Holt Like a Bolt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8e99549f33c55d98855e4484a33e8e30/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ultimate Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/23675da2aab32b2cfb46484aa8bf3adb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Love Songs Volume 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d45b636f71c902bbe563b590aadcc884/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stick by Me",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0bb46e62df7b9307f1955262a1aa7359/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt - His Story Volume 3",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b6ef3ea4be4741f15c6462dbfee4b711/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt - His Story Volume 4",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b6ef3ea4be4741f15c6462dbfee4b711/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Holt - His Story Volume 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b6ef3ea4be4741f15c6462dbfee4b711/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Red Green And Golden Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/156503eb555ca66024ad34cb105426c8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "New Horizon",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0cabc720ed700078e6e93e1a0a984905/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Further You Look / Dusty Roads",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3ca6e5eaadcec4fd4f98d9da39d5b22d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Max: John Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/540eac7e32acdd34e2828d92244a6398/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "One Million Volts of Holt",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b29094c70b29c89e8efcdf59f8023ef3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tonight at Treasure Isle",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5478225dd58ec0a2f8c044266a2de487/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Love",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e28196b52113334e17dd1817602a7a4c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Here I Come Again",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2139ba3af260e9a54edf3e0b76f66181/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Slow Dancing",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ee492045ad15ee386d7872ca31a1ce4a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Children Of The World",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/239b56e9cb405d0d4fcf616db3ae4c36/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Why I Care",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dbcbaf75eb316cc59cbbdf0939c6e9b8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Reggae Christmas Hits Album",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0f29a31d88ce488628b1f9402ed641c3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stealing Stealing",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/921aa6df36630ef05e70a7b338a0db18/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Police In Helicopter",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f02da11b1f841862e0e8177e433cf4ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A1 Disco Showcase",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/574e927e2af06f357fe14a8616f7aa60/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "World Of Love",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/197c2fc321f48d0d49be17bd4a2ce3f0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "2000 Volts Of Holt (Bonus Track Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/676353750a9eedd32edfb8b7611efba9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Time Is The Master",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/69199ca307f65708a0126ff79c429574/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Classic Rock - Bee Gees": [],
   "Classic Rock - Bill Medley & Jennifer Warnes": [],
   "Classic Rock - Bill Withers": [],
@@ -12433,7 +12835,76 @@
     }
   ],
   "Classic Rock - D-Echo Project": [],
-  "Classic Rock - Dancing Fantasy": [],
+  "Classic Rock - Dancing Fantasy": [
+    {
+      "albumName": "Dream Into It",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ae6849ea535f400ee6b4cf562bf3965f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rebel Yell 2.0 - The Remixes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0d2a7eebe2ba7c77e5dd9d58c35a3442/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Billy Idol (Expanded Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8738b6dacf9f22e60c512df665efcfaa/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vital Idol: Revitalized",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fc828d91c3eee389eb24f3a05112ee8e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Pete Townshend's Classic Quadrophenia",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/154c7a902cc7e709741c0dbc820ec939/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Club Wedding",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b5434daab84dc5ccb0d0dd2d64168d19/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Idolize Yourself: The Very Best Of Billy Idol",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9adbb85797274ee25042cbff5a43e72f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Happy Holidays",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f071a1d38056de24e2f7c426b31e39a3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Devil's Playground",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8dad48d8fad1ed6d02941a26086eb0df/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vital Idol",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ab55c8a1a84336d9112f9ad91f58c8f5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Greatest Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4d5632c55de9de7078f23670068aacca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cyberpunk",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/93d556e776b7d1f26ac700d61d25b7ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Charmed Life",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/38a065da1b4efcb6e9ef41794ee220c2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Whiplash Smile",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c3867f65c70e9769f293adce800e93ed/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rebel Yell (Expanded Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2db6993dc436eb13c98a7d663112eb27/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rebel Yell",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/eb0d342c982a77d5e1c106112dcd01c1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Billy Idol",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dd56e697dda18672018f6f54207361e5/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Classic Rock - Danny O'Keefe": [],
   "Classic Rock - David Arnold": [],
   "Classic Rock - David Bowie": [
@@ -18272,7 +18743,44 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a85b3ec238a30d2faddb5dc21b0fb22a/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Classic Rock - John Barry": [],
+  "Classic Rock - John Barry": [
+    {
+      "albumName": "Old Fashioned Ways",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b8bd8cd4ac629e3d1fd87d8afe459158/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Originals: Gregory Isaacs, Ken Boothe & The Heptones",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/096f5b27c1bc452204695b5559f4d53f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reggae Greats: Ken Boothe, Pat Kelly & Delroy Wilson",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2e844db2a031760472db1de53d36b959/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Boothe Unlimited",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/439b37e023a7df82636b0841385ef340/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Inna de Yard",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9b77e2ffb0ac037f37d2fded6f9d8a0c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Journey",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/41a85631250844283c109a47c0a99d94/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ken Boothe Live in Paris",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5980be46940b1be37bdde078a5168fdb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "I Am Just A Man",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/08719e067547d97ae62e8a25c36006ba/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Freedom Street",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/df6005b603de6f81abe8b28b653e3b64/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Classic Rock - John Lennon": [
     {
       "albumName": "Anthology 4",
@@ -71777,7 +72285,24 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6acf7e3b94c244565575317f4c7d6adf/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Between": [],
+  "Between": [
+    {
+      "albumName": "WOW!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e3edbf11a6d0bfb66f0ea0808197009b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "I Love My Girl, She's My Boy",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e961411325af75c66cbcefb4a0105210/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "CUTiE",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/efa151c92347b533816894a002633284/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "i like when you shine!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b249397346d23f2488339e231dd31336/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Blodwyn Pig": [
     {
       "albumName": "Radio Sessions 69 to 71",
@@ -72403,7 +72928,44 @@
     }
   ],
   "Cathedral (Neo Prog)": [],
-  "City": [],
+  "City": [
+    {
+      "albumName": "Coco Moon",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/081f7a8eb725206bd22dbfd8f2ab528a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Coco Moon Deluxe",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dd1d52bfbfd8431927f014fbd6c428b1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cinematic",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/666bfb021a53b45ba8591ded7ce0ceb5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Mobile Orchestra",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1810c0b479f222ccad50cabf9089dc7d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Midsummer Station",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7e6ddcd830f7a041f606d7b29864be2e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "All Things Bright And Beautiful",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4c70c8227b827651c0ca769e136daab1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ocean Eyes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c923db2cb6698897426be066e01086c3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ocean Eyes (Deluxe Version)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/069ce9996582adeeab24d4d03828a433/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Maybe I'm Dreaming",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/833ae7869c81b5c10529a13c185c24cf/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Eumir Deodato": [
     {
       "albumName": "Eumir Deodato (The Crossing)",
@@ -73411,6 +73973,876 @@
     {
       "albumName": "DEMIDEVIL",
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/69634f71cc3dbc34637e99b12249fca5/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Ars de Er": [
+    {
+      "albumName": "L'adieu au Monde",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2812435b846dfc6f75fbf22756d4d492/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Attacca Subito",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e90a9b0bb21c1481f0d11ed27d2f81a2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Other Side",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7e22cf6ea82b66cf8ec7e91fe0260260/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "La Métamorphose",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/322f2cd751f1ea81edad468f50694997/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Symbole",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/931145a3729ddb2e7bbf67aba683eeb4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fièvre",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0fc7d67cfbaedf1cb8eb9e9e2516bc3a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Le Temps Passe",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/79c1583d5e54f0a75fb6801c739d667f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Noir",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2a60fbed3ed0c36f50078a977d20ab96/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Passage",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fb888411a5c45ff659377db48a01420d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Marionette",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/35e76a8a03fc74226de01780e46d3983/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Eremophobia",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dc0876bcb8432028e02a3c040eaddd88/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "La Vie est Belle",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bdcb451f78093a3fbdc284652e52ffa1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Сamp d'extermination",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7b12c013b4c1d1cd5301a17e1ea967dd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Incognito",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9d243dc8e75baa898f21314e5814a62c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Deux",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/709392f3610efcac0576c67b1d69e855/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Somnambule",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5ed9a49748b88c606bc9384e73a9fcda/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Epidaurus": [
+    {
+      "albumName": "Earthly Paradise",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/13f07024cc194aa46c3cd4c3e5bf492f/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Fungus": [
+    {
+      "albumName": "Morning View XXIII",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b32cfe7cd2dbcd6b21535a227060a817/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "8",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/75e7a0f0f6db8c0d4742dcf102e15047/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Essential Incubus",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a98197c25001d9bb7867c4ef975101da/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Incubus HQ Live",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/901cf4ff32f7d1430ba9aaa90c1b291e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Incubus HQ Live Deluxe Edition",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2b46239c9caf39581c9ae2e792eb5ed9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "If Not Now, When?",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/391678264a807d9e0cfe84c76a9c86a2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Monuments And Melodies",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6511114e8c12d7eab633feffa8866060/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Light Grenades",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5c8658c0e86159a6139df65694bec5df/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live in Malaysia 2004",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c675882d61db9a32ef5a55ad7d9561bb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live In Sweden 2004",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1e72338c8855ad68fb939089a050b9b5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live in Japan 2004",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6d05233a5562da3ef5cbc3860ea2b81e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Morning View",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b8a28cfaa956f5660284c9548ffde604/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Crow Left Of The Murder...",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a007c0825fb932dfd416145539bf0e43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Make Yourself",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f657c5dfd79ee673edac567f6dd2e7ee/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "S.C.I.E.N.C.E.",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e4af198ebeacc1283541703dc8a66d80/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Grant Green": [
+    {
+      "albumName": "Grant Green Icon Of Jazz Series",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bba4fc3c4ce9302ed426e537737e3c3f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plays the R&B Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1624e887472c2f4ddd70d7f18181d7a5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Slick! (Live at Oil Can Harry's)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8c3ceb646ad5a522d96db02bdf85a254/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Finest In Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/53693b85edc6b2976cfad0520460de1b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live At The Club Mozambique (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dcccd724652e9eef596a2cb0516f9eef/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ain't It Funky Now! The Original Jam Master (Vol. 1)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e8e19d8b93e6f2d70442a55a469c35fd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "For The Funk Of It: The Original Jam Master (Vol. 2)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/717f6a8487c44eed1b3a121947864b88/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Mellow Madness: The Original Jam Master (Vol. 3)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c5e0e7cc49536f28bb2bbb141e85410a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ballads",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2e1978fb89a8821a6233c1df8ac947d3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Retrospective",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/74811c41ec8f6133a4e40616765421fd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "First Session",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5dd5960805c9c2d04aae784ffc01185b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Blues For Lou",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bc5ea7f83c07ba8cf8be2b62f326d1f3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Standards",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5c0401976a7629d21b95684402456915/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Blue Break Beats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0729545bfb6797d1121e02ad562899a1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Complete Quartets With Sonny Clark",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/964cf18fa32962837fcf8e6c010fa97f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Best Of Grant Green",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e951135402b6f07736bd0fac6880ec1e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Born To Be Blue",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d45ed3793da6d79ee74a8e03df878a92/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Nigeria",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/28037ec408a52be07efc30ee59982605/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Oleo",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/72792c3bb0f8e81e897fcc9011b521fb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gooden's Corner",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7967995c551a990d6e021c667c47d42b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Solid",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1370e72ba294869dc94139587cb3d0cb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Matador",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/85044ad39c9e5deab04239e58440296d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Easy",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/10198b9350b5b6a75b0f12d78de74751/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Main Attraction",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0fd672707676b34501872faa7b69dc01/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Shades Of Green",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1004d1630ed2abd9304b8e292aef121b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live At The Lighthouse (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3be20ce87c7c18a2fe56d5a18bd628ab/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Final Comedown",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2e2bd7e0daa4d515035f64e057c32d6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Visions",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/959f31bb7132d7a36a442a69afcbe164/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Carryin' On",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d9d5c68858c9111bd26a4518b55b6be2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Green Is Beautiful",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dfe2b24b075435f62907d3637cd812b4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alive! (Live At The Cliche' Lounge, Newark, New Jersey, 1970 / Remastered 2000)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e3f73fac90a2b9454f30b87b0e7d0f2c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Goin' West",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2ab941f41b6639299131c456b04f7406/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Street Of Dreams (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ef5bf8723d9fdc07069c47af79075dc0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Iron City",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c95045b00e25be73e648507c76405d6c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "I Want To Hold Your Hand",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dadc3b97e320c8cf2fa1852f31175558/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Talkin' About",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/439f8eefc0e705b76a8ebdaebb02f143/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "His Majesty King Funk",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/85dc6d711b004b998ed43dbe2f84c91d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Idle Moments",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/06ad9148794b4e598653fe85e614d5e2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Latin Bit (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bb469b94108caac3572948c6a8c86578/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Am I Blue?",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cc3b6a0e9be0840d53880968deae6e8b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Feelin' The Spirit (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4bbae94b661d37e1b33f3d10dc4108ba/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Green Street (Rudy Van Gelder Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7ee9c7ad380b701e6b31edb78ff48e3c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Green Street",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5bbca26faa77d1c4209ea5036aae3f4c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sunday Mornin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7bbff8db7a5f07ba436f72b40ed2831d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Grantstand",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0be6b27a2c8073960f5c93743c313746/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Grant's First Stand (Rudy Van Gelder Edition / Remastered 2009)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ad1ab1be0a96b974c036c8902b5b1a92/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Jade Warrior - Jade Warrior": [
+    {
+      "albumName": "Borne On The Solar Wind: The Vertigo Albums (2022 Remaster)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/68f664c0300a2e3e162532a2c43d2a43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Eclipse & Fifth Element: The 1973 Recordings (2023 Remaster)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/92ac87bd6371c67fc1bbce85f2b52d35/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Now",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5101b4d32f3d410bb859bdc5d3523181/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fifth Element",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/981e19159e366d4b4f1def7d449ccb2f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Elements: The Island Anthology",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6dc53c6e5059129620fb6efb97fe304d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Distant Echoes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/67aaf75bc8640fc704b906c89c990cc9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Breathing The Storm",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0ccc61c10c9d7c8e65d94f91180b208b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "At Peace",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/66c442144a013839761bb4d0eca2f856/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Horizen",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/44eb672868a04a42f13848e5787ab417/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Way Of The Sun",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6b935330f4f668cbe13fe916569c927e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kites",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2d42077530ecbb468c54452f3e34400c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Waves",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6ab37ef32c6084147bd49d2c98691e12/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Floating Worlds",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/25fd48b0dfd1db5e40344cf85b8087bf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Eclipse",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d6a95627d7e94857a378138b962fd6ca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Last Autumn's Dream",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c2067d60f17916fd12291cbbce275947/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Last Autumn's Dream (2022 Remastered Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f54ea9fc194af84aef2776c5c5421c57/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jade Warrior",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c75fbc7c4d76006921882863cd95da05/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Released",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/03f0468e11dc1a18d411b484d9e0fca1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jade Warrior (2022 Remastered Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6c640091330e4b495bf1a360a0a1268c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Released (Expanded and Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/264be1dd38589ab26fc11e65099c88f9/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Jimmy Smith": [
+    {
+      "albumName": "REFRAME",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b5c1d73f0c27a542637718aaa9206705/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Cat",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ca4509879611fd5532a25da7a48a7a07/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Encyclopedia Of Jazz, Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/45d650a7d2f8afb7e2f1203b37926505/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Merry Christmas, Baby",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d87e7eb7b5bbd636ab27261840692e45/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jazz Masters, Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b865f31a5cc57d1745e0e14c10d65c49/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stranger in Paradise / It's a Sin to Tell a Lie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3fdc48b0bb30707a3b175c19dbf1edcd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Verve Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f4fbc916510a1518fc3259b7640f6039/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best of Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/41c1ed5fe0eb2ef74951961413566278/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Unforgettable",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2254368dbf9a96f076f33e7ee488bd5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live at Islamorada's Festival By The Bay 1999",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2e13170725b55a230b701be4388f5366/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/340a73a1afbb61ad335ee0e7ae9a6d72/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "When Wine Was Cheap: The Steamy Bowl Tapes '91-99",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8a6b2f986fefa2177f49ccbd1262b6d7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Complete Verve Singles",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6477a012a27bc5ea622ca43113dbb874/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Fantastic Jimmy Smith (Digitally Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4af71ce5052428481fc79598a4bdca45/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jazz Rock - Live In Israel",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/15a2eb9c84f4aa393eaefd264dd457fd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Organ Genius - Jazz Sessions NYC '57 - '58",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1ba452dba4c85ecfe4528aa47cd4f37a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plays Stranger In Paradise - It's A Sin To Tell A Lie (Digitally Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5714a6cff20242d7d39eb32ab947f7bd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stranger In Paradise (Digitally Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e654fd1bb452f2dcbdea68316a22c85d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plays The Hits (Great Songs/Great Performances)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1b9dbc2402fdcb7eb5c03f572339a155/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Definitive Collection",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4eaacc59bdca3c48aac463a9c4f750bf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best Of",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/03f369f5c38cf2c498768e1e8d62c3eb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Live At The Village Gate",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4d24b36797b2ed8fc1873a18487d4fd1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "First Recordings",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bcd1cbe189d37262170febc13e9cbf42/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Straight Life",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/63dc046ee5410ce4487ee0641bf4d49f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Finest In Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6475ba545e9fe4d1328ca6e4603d7471/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/38c2d8f83412640ae9f02e3417e05873/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Music For Lovers",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/615ffe235c070eb9cb4a147db2748108/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith-Retrospective",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a476e274f6aeefe8450dcb71e1ba5ee9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fourmost Return",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2da3f93484d66edf67d3a5bafde6ccbb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith's Finest Hour",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6f7a4d3cb9173adce3c35467b8e31a85/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Incredible !",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8aea895586f4797dec01ed92fffe3977/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bucket",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/50ec7f5c8a28a6d327403ee417e6a868/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Dot Com Blues",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c21ff916047a83f272c8f14fd631cc88/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ultimate Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b91223dc13f736f130fa110cd13a67ae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Six Views Of The Blues",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3ed71578cb71db5b88e974372f5b4989/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Standards",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e41e0a2da703abd659eff193a46c68c8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lonesome Road",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/78f1dac99d68af8d763debe73f8efa9f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cherokee",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6b04afe3756740a62997e03318c06069/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Talkin' Verve: Roots Of Acid Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cfcb93c3d66a7d93c5b09f49abcc8ff6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "All The Way Live",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d014db0abca825b0b4a4ab5f46384b79/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Angel Eyes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4143eba5dcd55f50af7933bd43ad6f8e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Walk On The Wild Side: Best Of The Verve Years",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b05b85c14ec4314adfe57be03dbe447b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Damn!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e2e6d45c6513cff9359e6e42cd0cb78b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Verve Jazz Masters 29: Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ecc239eea2f25ceae8c38ab7cf8aea03/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Master II",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2c625967cec343c77d1b5317d18a3bae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jazz 'Round Midnight",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5a64ed2681c6529f4a2a7a07eba66648/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sum Serious Blues",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/112a900e0e5aefb37407491804f87530/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fourmost",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/18bfe2fce6d5aaf2240bd2eb047b4f50/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Prime Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/116e8b454e0dcd180bb7ac2357d77844/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith Plays The Blues",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c56f642f1b4fbd9abb9a6063fca5dab1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Best Of Jimmy Smith (The Blue Note Years)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/24b7be394298eec91f6338c199bee2ee/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Go For Whatcha Know",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ee83151a13263f32cfea4caf3a21608f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Keep On Comin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6468f583c3c2caebe3cda23196b1d14e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Off The Top",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e5b172b7609f46ffcc5224caa56e632e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cool Blues",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1277cc4ad0a202b7e83397c0491d19d8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Cat Strikes Again",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3a0e372161e06ec4adcdeceb0161468b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Unfinished Business",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1cf03b23e3335d61bb1383bbd6ca968b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sit On It",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d69c15e948b23a7901fe220a2f6c1511/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Portuguese Soul",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ade08011bd4def5c205212065ccccb55/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bluesmith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ced3517fe24c82ab2eee0f761663e05b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Root Down",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fcae693efeb157c15a863fe3b5c0b018/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Further Adventures Of Jimmy And Wes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f5e6a85488a44a9320d1f3e92ca07a8a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Boss",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2552ffac66f11ab9ef3360ebcf87f8e9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Stay Loose",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/62c835cb0f86ff1beb4dd6f99b967d3f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Livin' It Up!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a60238f79defae2b640ca5ded74a9d10/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "I'm Movin' On",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/214c6cfc98ca896427ed5a8d398d5cd7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Respect",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9da68d70e95622a783ecece90b92f969/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy And Wes (The Dynamic Duo)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0c069333b4fa22c6bc9dcfb4b7f022a9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Hoochie Cooche Man",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a655548ca91fe19c7342ae27c5bcce58/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Open House",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1f82997f57400c188e00f3f0da886c72/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Dynamic Duo (Expanded Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8ecc2310954a12d1a912dd276fc68107/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Peter & The Wolf",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/65255e59c394f7433f07fbd60de4b7f2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "La métamorphose des cloportes (Bande originale du film)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a13a90dd02179fbfb20e88959b8fa072/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Got My Mojo Workin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7f8c208bb48db3d0b72b1886d877e31c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Softly As A Summer Breeze",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/605829e2e26524420c7295370f11d892/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Organ Grinder Swing - The Incredible Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/52b867e0491e7d4c823bbb67f5076f4f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Christmas Cookin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/78ff5c1508c7317c4b162af615cfd586/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Prayer Meetin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a59d3885c6af0c1289f60579a36bfec2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Who's Afraid Of Virginia Woolf",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8ee2a9d8b19d869db500e18af0482530/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Blue Bash (Deluxe Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4af2760e447f061be26b402e70cb4519/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rockin' The Boat",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b58ef555c48983ac3d6d4841684911f2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Hobo Flats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ccfc0bbd1d5a05ae0032af01cc9bf84f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Back At The Chicken Shack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/df18f57d6065dc06f40786e572d9780d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Back At The Chicken Shack (Rudy Van Gelder Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d103cbd0b583f7459d2ad07b11022922/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Any Number Can Win",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/16d390cc63df0a58a5b1bc00b1f7a4cf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith Plays Fats Waller (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/46f7f25518abb36ffbf423e2c34eab68/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bashin': The Unpredictable Jimmy Smith (Expanded Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/615fb74e200af98a832c636dcc88ffc8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bashin' - The Unpredictable Jimmy Smith",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/615fb74e200af98a832c636dcc88ffc8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Midnight Special (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5206a48b0edf6a405d1abc0eb370671d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plain Talk",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e082a654e1bb318879848b445988962c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Crazy Baby",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/44feeb1942e9199f37e835021cfad774/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Home Cookin'",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b90baefcb122e284f3f872cb3c810f2d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Sermon (The Rudy Van Gelder Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f77726ceea444805e330a90634d7529c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "House Party",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0df61909f3708f13e13d246870cc4593/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plays Pretty Just For You",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e282d3acdc38725d3d78b684c3d6b21e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith At The Organ (Vol. 1)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2843a909d66711e01e9633ce71cf005d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jimmy Smith At The Organ (Vol. 2)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a80fffbe74198a36cbba836801909822/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Groovin' At Small's Paradise (Remastered 1999 / Rudy Van Gelder Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d713ac08a1c813ef245cdc15575a31fc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Date With Jimmy Smith (Volume One)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c3f9005e2b1447f8c369c8fdad37a596/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "La Dusseldorf": [
+    {
+      "albumName": "Viva",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6f30eb426a49a1c90cb1ed4fc7225bc7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "La Düsseldorf",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a315a5aa98297ecab05dec9f66750ba6/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Malachi": [
+    {
+      "albumName": "EVERYTHING I NEVER TOLD YOU VOL.1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4b8d49f806c250b98568735958d0ff62/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "CREEKSIDE SEVEN",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/57ef8381dc278f229e687135180977b6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Progress Report",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b84ae2b79500de0ba8ff5820008473a6/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Mario Cottarelli": [
+    {
+      "albumName": "Una strana commedia",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/55b091bea46aa990960048c993150612/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "November": [
+    {
+      "albumName": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "bedroom walls : le salon",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5ba9e56644ebe63e8645c92b29e0228c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "bedroom walls",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Vox Dei": [
+    {
+      "albumName": "Obras Cumbres",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3394e6a8f7f3f29171508bde2f7ef964/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ciegos de Siglos",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5b72c4847616c0dce242885ae4cb2655/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Estamos en la Pecera",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f0efead9fde71105dca3de0519c53c61/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vox Dei para Vox Dei",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/772e793cc6704c506c2bbdb89ee6aaae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Es Una Nube, No Hay Duda",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8a098956d0ce5fb57ca32033ae9e764c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Caliente",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b3297b59054e6e4ca38e4fa6827a9b47/1000x1000-000000-80-0-0.jpg"
     }
   ]
 }
