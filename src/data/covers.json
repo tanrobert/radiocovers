@@ -75012,5 +75012,84 @@
       "albumName": "Dr. Hee",
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bef2fbc27b3d911c063c76a03ed52d5f/1000x1000-000000-80-0-0.jpg"
     }
+  ],
+  "Battlestations / Prologue": [
+    {
+      "albumName": "Viande",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fce289eab4782c1f7ba17da194808f15/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "La pomme",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fd7ed7507c1c8c25cb75adf2a223a69e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Racines",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/86222833f3349317b781b5b2cecb3555/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Brikabrak, Vol.1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/98fff0d8b23674c5554f38a9c0caa056/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Old Rock City Orchestra": [
+    {
+      "albumName": "Ipsilon",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7ffdf73177855b7d6b410c9fb0e719ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Magic Park of Dark Roses",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/77a1531a7896d87ffbe8738eb98186c0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Back to Earth",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2a68f13f5b40854404275678ad5bd5cc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Once Upon a Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ebaa15a930fe966dea55e4855092a2b1/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Orchestre Celesti": [
+    {
+      "albumName": "Cornwall !",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/54a3242d8a47490bac8376204f549294/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Anarchy",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2abfec07b6c93c98fedf876a735a324b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Court of Miracles, Vol. 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bc3001b13a1c43fd66a7f84372bf46e0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Court Of Miracle, Vol. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/068db4997ff7eab9ab4518866c8124ea/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Osta Lcve": [
+    {
+      "albumName": "About Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/05b385be21774168c11a103bb971c5f8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Isle Of Dogs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b068804f64591111307686fc5f11ca3c/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Thinking Plague": [],
+  "Trocarn": [
+    {
+      "albumName": "Praxinoscope",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3fb796c51642f30f04028453371d9674/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Elucubrations",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d2ee2e836407db2abe1f93c0a6001faf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Trocarn II",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b5ed654297c39de015dd19e50344b930/1000x1000-000000-80-0-0.jpg"
+    }
   ]
 }
