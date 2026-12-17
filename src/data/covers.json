@@ -76754,5 +76754,454 @@
       "albumName": "Sci Fi Party (Unser Flug durch die kosmische Musik)",
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4f2e18e54a3c58275f82f0d6db8f211a/1000x1000-000000-80-0-0.jpg"
     }
+  ],
+  "Bazar": [
+    {
+      "albumName": "BAZAR TAPE 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5ee4a283f5b62f15e950514b2457093a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Où est le temps",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/05ca25d9664b1a7df109b57f30d40ece/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "BAZÁR & Tina Knape - Na opačnom konci sveta",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e3c1b7be05bdfccbb883c0f4cf56166f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Passenger",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c66d6366616b25da0b5f2c32666bfc7d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Le fruit du bazar",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4429aa6994217478a042338564cef6e7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Selves",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/978a2da2625d95f7795340aba517bd0b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "CMU": [
+    {
+      "albumName": "Hood Stories",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/62596c03d28ee7d3c623e53728111aaf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Give Me Freedom or Give Me Death",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/44f0e0636ec95d1569eb703af307ccf4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tru Presents C-Murder: Uptown Legends",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b50473faf146f3efe8be66b966046b19/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Wrongfully Convicted",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b4ad1363bc525e8e97f9740db22946e5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Oldies but Goodies",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/69d5e73c566aa0dfa3a2cf913826b7cb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5f375f7e9f6264cd0db3c70165873d66/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Penitentiary Chances (Deluxe Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/83a1a9be0a8757b1e239bb6bbbd048ec/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Penitentiary Chances",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/434c39b046c191dab78103436026ef02/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Aint No Heaven in the Pen",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c9320cc44aa5d61d5299c29e70fc37e3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tomorrow",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/796d839e76b4f141b474a63e381c59fd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Calliope Click",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f59bca42d045cf9d3b66e8ff91d88ca3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Community Service",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0e68e92473b99cf86ab41201e485e06e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Screamin' 4 Vengeance",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ca3e4e8b6ba3c263a9bedbff43bf0c70/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Tru Story...continued",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/02c4405ecce779be36d4b3aa6420288a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Truest Shit I Ever Said",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9a2539a82b1094d2a794559caf3c1210/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Truest $#!@ I Ever Said (Chopped & Screwed)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8fe7376ac98920b2bfdba696e70da018/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Best Of C-Murder",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bef13bc29ae1a8ea7c528e1e05cef166/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "C-P-3.Com",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/820b42dbd1afd1cd3ab7908abdc16d2c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Trapped In Crime",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d6328857fd0b3d629d5eac2bdf419362/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bossalinie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/95a6e1d164ae194fd4a6441f816a50ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Life Or Death",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3de38c5474ddf0beafb730c58d70af08/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Drifting Sun": [
+    {
+      "albumName": "Veil",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b795a1bc57e685e7fd6cfdc65b2b240e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Forsaken Innocence",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/79a424bd769ca7987b7f16377452d09f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Planet Junkie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/18ad7d0dfe618b9abe3a46f17658f90d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Twilight",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f694c2b709bdf28559339ddde97ca915/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "On the Rebound (2016 Remix)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c234f58da9d3acac21512507ad65d71f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Safe Asylum",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9188667656547a1b1ada8c3be2444ffd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Trip the Life Fantastic",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ec3893167b16d9fb90d04a560837e827/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "On the Rebound",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7276d2c25129a1e1a7683f378bd8f502/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Drifting Sun",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3aba6ee269e1deee3ba1082b3a10c96b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Fuchsia": [
+    {
+      "albumName": "Vibrance",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/93924146e2ae80615a246a9268065641/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fuchsia II : From Psychedelia to a Distant Place",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c16b615617598cd2e339f712987f78a8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fuchsia",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/55f5e835d3ed1d315aad2a31ce2bb5f9/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Gens de la Lune": [
+    {
+      "albumName": "20 ans",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2d9c69dfec7404d593d7f3c6f277e0ee/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Hopper, Dean, Tippett and Gallivan": [],
+  "Jester' Joke": [
+    {
+      "albumName": "The Sound",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d30d6b0194593fb300c262d35ee195d8/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Moster": [
+    {
+      "albumName": "Bolts",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/383eab0b3905a267c6da683229ed8fb8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Springs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/12a901ae4622b98a41173f73e1e74e50/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Dust Breathing",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/833cb9fecc94bae238ccb27ef4f502f7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "States of Minds",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2b7102fc86c3ad1798bf17138e84d066/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "When You Cut into the Present",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ea1a1b915525f7639759de324fc54176/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Inner Earth",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6492a5d9fb4453a9712bb9357c06f468/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Edvard Lygre Møster",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/38b980d991edbc1c7c03838497f7893b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "OG Musique": [
+    {
+      "albumName": "New Beginnings Ep",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e1b79a633b94eb44300f56345b9dcc36/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rebel",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9f88b2b00f8cf7961c7875fa34459d4f/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Osamu Kitajima": [
+    {
+      "albumName": "Behind The Light",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9ff12a95c3a01be291fa6a428cb4f1f5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kyori: Innervisions",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2de5022268cbe374ccd253edc315028c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "FACE TO FACE",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d570bddbf955edcc38012da58bf36f37/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Ossian": [
+    {
+      "albumName": "Élő 40 év (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/df3f790fcb3404c57206fe7462e51b33/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Pop Top 40",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0584dee423910e9e0de363f770b8d1d1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Célpont a szívemen",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/41857eee75327a73c8fbc182439e943e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Angyalok és Emberek",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6f9d157a762e2b5fc42c2824ccaeaf18/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Most Mi jövünk!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3f1dd7a8d9986e10d07991c3a0a1c60c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Teljesség",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f3aca780987ed389bdb1f31d90096c78/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Csak a Jót",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a3b5bee7a3dbcb749aa0f2111b561f62/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Reményhozó",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d365c1d9b537759cb58ade2a8989a8de/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "60/30/20 - Tripla Jubileumi koncert I.",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/811e5104234379993fca8bbdcbebdec0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "60/30/20 - Tripla Jubileumi koncert II.",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2bba199ee61ca8d7b5a860b03a11bcb6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Nyitott szívvel",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7d51641c513d780e65f925f5edb4e8b0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Az Igazi Szabadság",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4185da56b0df44871000b5d949313b12/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "30 év legszebb balladái",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a1c5704611060f9d9196bcd7a9004db6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fényárban és Félhomályban",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c94f34c203bd3f40d56d41309e3918e9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lélekerő",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5aaad579e979240ced1dd30e7ead8d59/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Tűz jegyében",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7c68eddfe215d82f63794f52681b80e6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "25 éves Jubileumi koncert 1 (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/81b81b580c8db4c31f45ad74a7397657/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "25 éves Jubileumi koncert 2 (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/81b81b580c8db4c31f45ad74a7397657/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Koncert - Budapest Petőfi Csarnok 2009. November 28. (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/290ff3007658ddc9a249eee4712c90f2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Az lesz a győztes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9b74d121dbd16c38e82fd309f05cd4e3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Egyszer az életben",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/54acaa35ec0e7e4891fff3210564c38a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Best Of 1998-2008",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/724de23bb13d4f8a1d5e20125bc9d547/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Küldetés",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3c7f3aa3ca8b5b606083f057119ec95f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Örök tűz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/359aecb0a4b31eaae36a56bb57d75184/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Létünk a bizonyíték 1 (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cfecddb57216c651cd42d1f747e9858b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A lélek hangja",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b43bc33e310fc4786613c1c60f04e501/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Létünk a bizonyíték 2 (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cfecddb57216c651cd42d1f747e9858b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A szabadság fantomja",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a588754688b9ba44ce56ec1edeff2788/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tűzkeresztség",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3207603c036d43210cba3e93ae995623/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Hangerőmű",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bdbe56f47fa157264d39941a12c282a4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Árnyékból a fénybe",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d180ab46dd6a9e5dfa4f4be9f46584c6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Titkos ünnep",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/18543e12ef40647a19d8a6c63ed7a612/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gyújtópontban",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c8f62046744772b18e886fbdb4ea6640/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fémzene",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/411ebbdd97ec0e6428379db37099be1e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Az utolsó lázadó",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ecca1bc1aed70638788814273966508c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Koncert 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c532f91ee31ffdb8a05e60723618829f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Koncert 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c532f91ee31ffdb8a05e60723618829f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Keresztút",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1f5fa1400c3216b8460c1bc0e5c8d4dc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Emberi dolgok",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9fc2a8b82578018cbea06f61588e0c79/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kitörés",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c904fd73ebf92320521df1622937e6f4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ítéletnap",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d513f4cf07bbec1f3b4e33d08201fd57/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Félre az útból!!!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6d219483600c73a6c404635bac6f6f43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Acélszív",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ea2ab79874c48976d7da308646706f8b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Ronny Jordan": [
+    {
+      "albumName": "The Groovy Mood",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8171dff721a08362281aa8c1141af5b1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Rough and The Smooth",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a2ed700b94a7d22b16cd3f1f8c009984/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "After 8",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/02fe37a45c4b1e82fca6e15a4d4bff12/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "At Last",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/95db20ecd57171ce43faaccaff87ee46/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Off The Record",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1343c974b23597740dc96b14baa961e1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Brighter Day",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a2a0b83b994ff31c93a0c6c1798246f0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Light To Dark",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/055d83329c20992d40ba9f0d1991ff1a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Quiet Revolution",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/25e214393d5f77343b8e57e1368471c0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Antidote",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cd3c11af73b83cb426837838b6a1deaf/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "The Keith Emerson Band": [
+    {
+      "albumName": "Three Fates Project",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/88da420e567b05009f10b763244baf68/1000x1000-000000-80-0-0.jpg"
+    }
   ]
 }
