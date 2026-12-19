@@ -78404,5 +78404,853 @@
       "albumName": "Weidorje",
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5bd3ce65577cff6d962f83b82829ddd0/1000x1000-000000-80-0-0.jpg"
     }
+  ],
+  "Casino": [],
+  "Classic Rock - Carpenters": [
+    {
+      "albumName": "Classic Rock Background Music",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cca8426c06ec5c294f5e7a537653121c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Music for Studying",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/112b77709a761534eee5e9ac09a29c45/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/63c412b1c28df03609bfd671acd01a60/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Happy Hour",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f5c9076aa587115ad35fcf495bd9957b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Gold",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/089da741ec0bb4ae4298b4dbc34d7783/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Giants",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/da2ed68a6588ccc5a60debf0b628d234/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Rock Tunes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e346d62fbbe794069745713894aae43e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2237f44aaa20d269f9668f0011692656/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Greatest Rock Ever",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9cb6e8cd7660fec19aa95bef3cf52e80/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Heroes of Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/16d00ef66399c1a9f98f67064a48a45c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Rock Riffs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/84705564d0dc760660b0a859ff841435/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Magic",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8f41a29c60918118155b4c4dba764e5f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vintage Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2db7b5ac59fa6d2da27609f848cde20/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock: Heroes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/33526042ef0f3f157ee3aad101150f97/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Hit Rock Heroes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a9299c3b7763e724a428ef21c27ddd90/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Old School Rock Essentials",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2841d8ce4717a86715a8a17f848efbcf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Great Rock Guitar",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/695a8484ac0c6b0216de1f5537528c26/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ultimate Rock Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2e9469ee8a3a4c0714493b20b8209b5a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Tracks",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/49d17ee2900948005142463833f8d799/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Riot",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2b443aad9cd80b95b0b0189aa41ede1e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Greats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9a2a22e104f208e036aff07b357a96c2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ultimate Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/254cbee5e1e4611143bf6b9bc6039659/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Classic Rock Greats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1d5061a1f281c60a6bb4ffae6ab66713/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kings of Classic Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/281d1423990dd17a37507edbc3989e02/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "20th Century Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c4c351a3a21ac95de1baec1b74271503/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Essentials",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/772c0cc02565e688159a63b2310da01d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Best Rock Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b8e08f7ae83466ba6eb46ba2483ea455/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Masters of Classic Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c60c17efccec87474926fa43109d5473/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Compendium",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/300addf4e7dc1e3d672b6e55102d18b8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Great Rock Songs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4ddb5d88a25e7da1271795eb0fb244d9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Giants",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6903dfd92cab2383928baac6591064c4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Punk & New Wave",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8ea5ef7bf5cf7ca75224a64f471beb59/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Big Rock Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/587be5615c1d202185219c4f769dbb00/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock: Best of British",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/013af78c0c91dc45f77580c298312481/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Masters",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c04812c6276ab65302abe65036bac1ad/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Heroes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/32b0dfb8adf5221ae65eadccb5ddd4fa/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c04bb27e786e851ab9c8f20cfdadd446/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Classic Rock Collection",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f5a17ff169636730309cd7b81acce3e3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock un jour, Rock toujours, Vol. 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d7ed9964c642dbdc134c224c6376155f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Le meilleur du Classic Rock, Vol. 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c148014f36a7c0438da27b3e115c1a35/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Huge Rock Greats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b91edb4311987770aeb64c0593430d1c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock & Roll Essentials",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2f0a39b916de0625e2cc11596fd120c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Masterpieces",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4401b4e8ffcad2b177bab25660708669/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Big Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b3b56235b8328d9c9a6acbc33305ceb1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Massive Rock Monsters",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fa7a0df43359beb655caf5e7be6ad71e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rock Genius",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5bb3b73baf259341579e2c5ea51967b1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Massive Rock Greats",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b9ceaea552d26e7a54dc819fa80eb253/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Rock Hero Album",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/774653ac8e9b2109bf259e9e33298af7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Rock Essentials",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/40056f3ae921635d40dedbabf0dfb61b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Old School Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6f72bb8bea9e47e655a3a26dea3a0cb0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Essential Rock Classics",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6858e942afdfe0dd3a4fb33ce8fded82/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Iconic Classic Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f9439b69bf4f686bfa3c60768753b7b0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Timeless Rock",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7b163415daa480004ffe4056d447f814/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Modern Rock Heroes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/973392cdbdfbd8a9bb9aa8dd39c4681b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Dissoi Logoi": [
+    {
+      "albumName": "Different Traditions",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4db3c2af2b9a870cb8177cc559995922/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Nyx",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e71dc76d6cd1f8eebb9fb07f63845aea/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Giant Sky": [
+    {
+      "albumName": "GIANTSKY III: The Further We Go the Deeper It Gets",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/32ac0b07f52e66f58167f8696d24f1db/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "GIANTSKY III",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/edd498dacbe9508b16c18da2425c0b42/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Giant Sky II",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1c123c168e39256b52acf96783bef025/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Giant Sky",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5107769ef1dc326179cb70fc93fb7178/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Igginbottom": [
+    {
+      "albumName": "'Iggonbottom's Wrench",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2bd9db79ca2b6605de0dd06bc3f2a3d4/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Magyar Posse": [
+    {
+      "albumName": "Random Avenger",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e2fca84eefb974649ce6c3122a370c8e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kings of Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9d97a1f476417a7037954075857a23c8/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Mosaic Orchestra": [],
+  "Mychael Danna": [
+    {
+      "albumName": "Pyre",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b6a495da11f1741593e7c1da595d5923/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Seven Veils (Original Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d526d56d4aaf610b205966e8bea9b786/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Red Sea Diving Resort (Original Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d755d29effac33ef0a9c5ab2214c885d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "No Hard Feelings (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/30722d3e8211a9ad24d7240b95852df3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "My Father's Dragon (Soundtrack from the Netflix Film)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/69ab2c477f59171cd1a2881e4ae708cb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Where The Crawdads Sing (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/78375e06b29098637dd0aab720a6dbdd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Return To Space (Soundtrack From The Netflix Film)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8e5a1332f5587f110eb23de490a2d930/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Addams Family 2 (Original Motion Picture Score)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8e106117cd258928275d38321e22408d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cinderella (Score from the Amazon Original Movie)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b41a7d20de0b33902e06299215005ad3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Hearts in Atlantis (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/240b62fbd0976e75dc1674666358c014/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Onward (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/652615b3ce505ca58f16337288d7b006/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "After the Wedding (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/03cf679b56131bdeae0782305ff13200/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Dog's Way Home (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d09545b09fa9cadf65a47eb2380eba69/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "On the Basis of Sex (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/91694c1e19e50e4482dc0bc4d6408c2f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Breadwinner (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d2e9fdf2fe5d095e8b9eb2c88e7b513e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Man Who Invented Christmas (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9d44043d6f3ee0e8a1a11b46f9ed8aac/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alias Grace (Original Mini Series Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/33a5175b1c661a0b76d4394909acbdf8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Storks (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a594f1aff054d3abb92dfb9ff13293a7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Remember (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b8886542641c29d2be77170937fb6463/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tyrant (Original Music from the Television Series)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/99389ecb649ca1a3a4090b28761ed039/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Good Dinosaur (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cee8283cd2e8035f464ec61de8b79377/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Transcendence (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/090b438454c762cbd784b184a7bd1628/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Life of Pi (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/81c8ab6268796f182c429a1e82546476/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Chloe (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7b80031e4f14a88eda138a753f8b6fa2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Camelot (A Starz Original Series)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bb2c6913b5e1bdc619e31de4d74260cb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Time Traveler's Wife (Music From The Motion Picture)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/82d8d2b5d4b42a270990193879756492/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Score From The Motion Picture (500) Days Of Summer",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e4ff8d0f8cf3d158b657239df48df3eb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Adoration",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8d5693a28faba93aeba810ab92842a6d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lakeview Terrace (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f5b8017aa74a6a3b12262d2dbec6b7c8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fracture (Original Motion Picture Score)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/135799798153a462f564c28d7b4c6f30/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Surf's up (Original Motion Picture Score)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f0233c2cfb2db351ea72cb551c41ec16/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Ice Storm/chosen: Music From The Films Of Ang Lee",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9ad430a299e8211651c24cdb31f91984/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Breach (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/596b7379fa7b22903d4a7c8eadfcf34c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Nativity Story (Original Motion Picture Score)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c6bb571d10605745f0980fdc01176cae/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Capote -The Album",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1b34b77ec7d1904979e2f3abae5dc10e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Water (Original Motion Picture Sounddtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d535824f1e115d2335a7d8c8f4fe3e88/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Where The Truth Lies (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d735daa32a99fb71820b06302bd8d495/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Vanity Fair (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/39cffc03b662e27f115dbd7e50b17878/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Being Julia (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ba1d771623ec099fb2004ce391a8c616/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ararat (Original Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bb7e4e77af69725abe0098ee31973be0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Green Dragon (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1b2d80f2ed7d98d02eaca366fd334659/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Antwone Fisher (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d81bba045c2a3b701f83fe01dfe728f7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bounce (Music From The Miramax Motion Picture)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ee9ad62b8f64bd580845257960ed3f86/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ride With The Devil (Music From the Motion Picture)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a90ebb242544d8207ca8dd142470d75a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Girl, Interrupted (Original Motion Picture Score)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cadb49ba6bf7c4b7741d8bc0428f93ca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "8MM: Eight Millimeter (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ac8083da953dddbdcfe6d48263e45944/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Regeneration (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b5d0965a72f01de4295c30d5af0ef144/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Kama Sutra: A Tale Of Love",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f00672fa11f3fe2ffb4896359404ca53/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lilies (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e3282c284eb1804d75f2763dc30ee2cd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Celtic Tale: The Legend of Deirdre",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3209f7c025b7dc6b80ad623bb98ca802/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The ADjuster (Original Motion Picture Soundtracks)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ef94b7c41bf48228afc3903a26a63c61/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Celtic Tale: The Legend of Deirdre (Narrated Version)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3839ad16280de69cc6e9f163e9ec17f4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Exotica (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7927133b22ffd891a06a44f5de3c3b8b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Skys",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/df2f9a09d6971e457e5acc95122b0f34/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sirens",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f2488ff8d46383ed8f7fc8813f17967a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Moneyball (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/857c73a7f6f563887f095fcc0a662747/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Sonny Rollins": [
+    {
+      "albumName": "Go West!: The Contemporary Records Albums",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e9da188280da84cdfd2bd0ff9d985518/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Holding the Stage (Road Shows, Vol. 4)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a23e0eeda808e6871d455aac758aa42e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Road Shows, Vol. 3",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/520a1242c2cb387b37e0182e17d13771/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Definitive Sonny Rollins On Prestige, Riverside, And Contemporary",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/283d2af515c9411aced33fe10a818172/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best Of Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e6a95ce47a55a588e4978b514fe6ffcc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Impulse Story",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e5b97581ba22c7644bdb3b3ec2ef3560/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Milestone Profiles: Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1029fe4fc1d438595f648c8961a10897/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Essential Sonny Rollins: The RCA Years",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e44e32860956ed246d104fdd67477ba9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Without A Song The 9/11 Concert",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2cc8f432a3195c385eb2d8e2075312d2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Very Best",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ac3ea75aa2ca4801a9bb4dbc06903190/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Best Of Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7fd112ff2998da15ed6535473078b7e5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Prestige Profiles: Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/937381fde4f828ced0a7230d3984eb08/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tenor Titan",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2c362a8dc1bf6f78b39cde3ca2c9cd3c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins's Finest Hour",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/051778a882d70d5d10e76bf0bf3af1ce/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ballads",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/64921bcf90ba8278e2f261190d920a73/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ken Burns Jazz: Definitive Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/56b358868b6a38b5b1d949e7099c2836/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reel Life (Digital eBooklet Version)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0efac37d2c50ec2e8319e417b3fd2166/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Reel Life",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7c18b5512f00a443219802a2003746ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins: The Best of the Complete RCA Victor Recordings",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e921db0c3e04a0e9e6c27537e84f9a17/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "This Is What I Do",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/88de71c77a95a53d4e1629a320845295/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Freelance Years",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0c53d82c0a18c911a0397f52fd655022/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Greatest Hits Series--Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9c48b5d5d0abca5a95c75e6dd93d1931/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jazz Showcase",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e7bfd245a2abf8b0e3d74ad0552033a8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Global Warming",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1a68a1db8a319736e2b39877732dac4a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Jazz Profile: Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4b5b573f976220944b18c3b944f743f4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins + 3",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e20836b7c7718f1d65ead30b391e581c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Silver City (A Celebration Of 25 Years Of Milestone)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6cb2d2342e7c0e15f07b2527f2518cb5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Complete RCA Victor Recordings",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/386eed5c618bfa1f3b2c46a5c7378310/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins & Co. 1964",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d004e59aca2db032504354afa278e0f6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Old Flames",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5102c689fcf11997580b04918f24e140/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alternatives",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d10a8e3814ae74fc6abcc08586dc1072/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Complete Prestige Recordings",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/71dec384f0700d137ac0ab59f2c46720/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Here's To The People",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/69f5cede2f6fd4f06b9e2f622a467c95/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Falling In Love With Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b783d87cee085dbd1e41282b111d0b2b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/af6b03832451784d34567d1002632f2d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tenor Madness",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3be32e35dce9ecb15629f1e0cfe3f1a3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "G-Man",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f6bfa8264e3e4ec248e1269e29630e53/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Dancing In The Dark",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/95f7363821bda8d78e496f46fc3fe97d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Quartets Featuring Jim Hall",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f252de1f503718df5bb6f7d2442d800e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Essential Sonny Rollins On Riverside",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e606babbc80082cff490363efa26809a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Solo Album",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/60e0141f0a2b6df0654de14e0ba3ec31/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sunny Days, Starry Nights",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b4fb1315c987e4ac2dcb2db815f04e74/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "No Problem",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fa839495ce17571193824ff13692e1e5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Love At First Sight",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/09899e37776d697939c2f962bf90e4fe/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Don't Ask",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a2aa87cf8ee92041214a05dc095ce8ec/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Milestone Jazzstars In Concert (Live At The Milestone Jazzstars Fall American Tour, USA / September - October 1978)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7aa15a6caddd008150832ade4b195c43/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Don't Stop The Carnival",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/daece7a1913aee659fad23131f3fca41/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Easy Living",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0192e409d1b4c2dc4974a1a9afa3cc10/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Way I Feel",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/07916bb155ede9c46ea10109b9159392/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Nucleus",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/63532def1845ead0644a5f5df9f8d8eb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Cutting Edge",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8cab43b4ae3655acae102ce270e4d699/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Horn Culture",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a66926f7b8eace193d1fe5e2f32633cd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins' Next Album",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2791f50900713691575873c92e5e5a7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alfie (Original Music From The Score / 2025 Remaster)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2715044c8855999466bf01531070c0db/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "East Broadway Run Down",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/94017dcdb571fb96fb21bca7f94ab71e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alfie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0dab2fd106a18c9ae8f906a05ee77013/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "There Will Never Be Another You (Live At The Museum Of Modern Art, New York, 1965)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/32f2e2dacc433a1372e7e7d9abb3009f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Standard Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0067faac756a42d533ef53cc11189b72/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "On Impulse!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f54bfa32e60697bd46c0b00058818d1a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Now's The Time!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/96da68a3937e5bf5c8a81f149ceca0ca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "3 in Jazz (Remastered)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d4be92fec57b02dd1bdee3100d7fb7d0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Meets Hawk!",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/66e1f9ce50d4968d3f7ea65e600737fa/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Our Man In Jazz",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3e93413be2d213950a3cab7758747c08/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "What's New?",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/70f05b9e5e33bb2b21174c2c2b5cc368/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Bridge",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fd6acf3c765570b2582f87c79f0cbf65/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Boy",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b8d94f25ea4f84aa42b5c4ff034ca39b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins And The Contemporary Leaders",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/49e30055be411ca25231960cf20fc8b3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Side Up",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b98ebb84774963fc54ebb00cd5dfb66a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Newk's Time",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/37c85125d67aa95dfe129cfa66880217/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Brass/Trio",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2d5e0d05c26b6ebbf87fb5f7afca8bdd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins And The Big Brass (Expanded Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/22a653f4c7b5f2a67a5239ef301b8d98/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Freedom Suite",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5d1c68ffd6311f4b16668a7d85ea7e53/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Tour De Force",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/283140d036d5e96d3a3db0ac5520b76c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Saxophone Colossus",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/26961cfcf116bddd6446c1ffc376852d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins Vol. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0b424310f1c635bddd8c5b56997a3133/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sound Of Sonny [Keepnews Collection]",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d30123545fde23f4eac37593ecf9ad00/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Way Out West",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/db3e483790b811f1a79df5e0345fdbd6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Night At The Village Vanguard (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c77dbc9bcb56bada07c7d2917a154366/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Volume Two",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/84af4fbeff9dbbe23a0659dcab0a0efc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Sound Of Sonny",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3a9dadeccafb33d5d42e4db9dfab7f18/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Way Out West (OJC Remaster)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0febf1ce3922e93bc4aa718f120f530e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Way Out West (Deluxe Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ec35c56c1cfbbc892c0d1c0aea825231/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rollins Plays For Bird",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b06c57d0769e0d9646e6586ebea2d677/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Thelonious Monk and Sonny Rollins",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c760f7399b198641912bc7ed1ea80ca8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Worktime",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bd9b667babe8214abd026c8b95660bad/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sonny Rollins With The Modern Jazz Quartet",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3df2e3e797117d76de786269ce5e1fdf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Worktime (RVG)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1720321690b107dd25d1ae7f475bed75/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Moving Out (RVG Remaster)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6b8f3e5d687d7485d956e427322ea367/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Plus 4 (Remastered 2025)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e815eeb2a266c76100d55d0fc758e5e1/1000x1000-000000-80-0-0.jpg"
+    }
   ]
 }
