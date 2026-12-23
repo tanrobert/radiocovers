@@ -81151,8 +81151,416 @@
     }
   ],
   "Jasper Wrath": [],
-  "On The Raw": [],
+  "On The Raw": [
+    {
+      "albumName": "Climbing The Air",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0cc384e4564c941b7e0d1cd334c9bea7/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Sonorhc": [],
-  "Zita Ensemble": [],
-  "Zzebra": []
+  "Zita Ensemble": [
+    {
+      "albumName": "Zita Ensemble",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/49130f365ddd3c2c65551c5c39830153/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Zita Ensemble, Vol. 2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fd18d1b83e8e1dfdf5e479ecb7d56c00/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Quintet Sessions",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7f4ed5b98050c64d6cd5bdda124075a3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Zita Ensemble, Vol. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d4befda93c5bdc7463685c9ef3f3200b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Zzebra": [
+    {
+      "albumName": "Lost World",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ee4f717ab87dbbc4cb83bf4a5e29b295/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Panic",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a63dd7e7db920e9fa81067ae26a890ee/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Zzebra",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6b7d5ca4e6bfbc6726030e035fc733bd/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Artem Bemba": [
+    {
+      "albumName": "Чистий Спокій",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4ee62cb2877dbae6e6b47b17da3d0905/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Innerscapes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a0d80881d358633635d53cc13f37f6ff/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Goodbye Oasis",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fb33628c128e2c96289ec720b38e9e8e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Fried Autumn Leaves",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1c18fca0446aa876a98059ba8ba86807/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Dog Days",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c8a211d78508fb369b3187299741b39d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Harvest",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8c741e419a2a23fe0efab4ea0d8ed253/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cinealarm",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9d7e6e0de59758e16abb030d81b761ed/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sanctuary",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fb092ae6fac3e02299650f166c1ef150/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Basscoast",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ad6d6b0fe38c7a209207279cb11a2f40/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Controlled Bleeding": [
+    {
+      "albumName": "Carving Songs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/635f5822ba4027e00b20086c23560051/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Larva Lumps and Baby Bumps",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/623c9cbb6be4837e71e500776d9f95c7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Larva Lumps and Baby Bumps (Bisi Sessions)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dbb03f342e9e8af57bc9de484afcb361/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Body Samples II",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3847a39613ef096b38dbf8734aef05e2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Distress Signals II",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4c70c750d8f0d30241217f70617d5673/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Perversions of the Aging Savant",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/054e2da6383d0928ace80e72b20d4d1f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Odes to Bubbler",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c580eb5b727d010c49d39f0a6f9e7796/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Before The Quiet",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e0dc4b07329059a305835eeade1ec11b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Shanked and Slithering",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/785ec4e5108fa0827a6727d6796b8f3f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rest In Peace - The Best Of…",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d771b5bfe0fcce0d87601a6360478578/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gilded Shadows",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6b2eeb49aa765f82efe0f2e64d9e69f3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Poisoner",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/edcbde28a484b310af4f67362da4142c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Inanition",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/337f41d6262e2d96602f109945b8d131/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Dub Songs from a Shallow Grave",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2adfb5ff942ac1957ef4eb67ac2712de/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Songs from the Vault",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a16fc93b85edad2ceb24b89e69ff8907/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Drowning",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a9a080baafeed338a0ace25641c320bc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Songs from the Drain",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b151df0246813de4940f283622f308ba/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bladder Bags and Interludes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8e45ed38e31be42df5cc913fb338fc78/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Penetration",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c1bf67390cf7cd8c170d6b9cc7abc45a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Golgotha",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b2eebfcd2e343a20152e087bee07bbb3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Phlegm Bag Spattered",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/03fc34dc3b4f3dac57305ddcec7c249a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Songs from the Ashes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/40d171d753f08ec4a093b7e5c271e857/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Music from the Scourging Ground",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/87de826286fff2b13cd9925c60e9eb0f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Music for Gilded Chambers",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0f01593d904b05a89053353070e1ec63/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Between Tides",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a0174ed91f602b3a3f8973e837422a72/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Curd",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/123b0b5887e414f7a74a46d5d39332fb/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Core",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1ceb5d6922920db24703e3759cd0056a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Headcrack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c985944f4f65d48f636ff67fe3a8b32e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Body Samples",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/db3efcdb80e7a18cde32052f60ec71c4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Death in the Cameroon",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a3a5e6586270237ad30d6624baa12bbe/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Distress Signals I",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5d29ae306d7aebb002aa105a70ae91e0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Our Journey's End",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6cff4d9ba714ac93004f7f7b9c4fa599/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Buried Blessings",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c4c460a95676f3e033c8746180f2070e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gag",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7ed19c8cd997918cd5fd9771463ca621/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Country Lane": [
+    {
+      "albumName": "Sunset Melody",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/35567fb80d4562dbdd5a7301eb60069e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Substratum",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cba23ee308d7c2f3c1d598e52840cdf1/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Crack": [
+    {
+      "albumName": "The crack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/02ad5c616f8c41176aae6b646ce5084e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Mangrove",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/991b8c4ca682b12d29c6419811981c5f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Crack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9dcaf7097a9200920f93a20a114b8c21/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Best Of The Crack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/737fe4b50401ab8d32bb6767348ea6c9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "All Cracked up - the Demos and Rarities",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ad40db6325f9fcf4b1c3e823a953ce85/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "In Search of the Crack",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a9e05483dbf2cd692c43dd8f0da38fa6/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Cross & Quinn": [
+    {
+      "albumName": "Cold Sky Blue",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/56b5c8319dc69e396fb21639c1aee503/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Ghost": [
+    {
+      "albumName": "2 Big To Rig (Original Motion Picture Soundtrack / Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fe96a1ed2dc552f6d20e1849a572af0c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Skeletá",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b023f8b09d5485bb371bd53ff50593a7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rite Here Rite Now (Original Motion Picture Soundtrack)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/929b13d52a9ce7b6146af4f667f9ca44/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "13 Commandments",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9100019e1416f84c29dad0cfdc745dc0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "[MESSAGE FROM THE CLERGY]",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/28a81013ff0fb773cc766aef4bd2900f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "IMPERA",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bc48dc99554a44aaf15600627a11d23a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Prequelle",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/03aec724767662a7461d5ea2a73af1d6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ceremony And Devotion",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e77427304850f291e9d8c553b8a7ed6a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Meliora (Deluxe Edition)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/dc2725878f1fc98644b1fdfdc608e23d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Meliora",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4b90ca614097ada4b00ae602bade18b8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Infestissumam",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6a1b7487da18ddc3f1a5f5d040a989ca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Infestissumam (Deluxe Version)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/279018b6474c97b8acf2b5b104514523/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Opus Eponymous",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/88759caa2db95bdbcbd9aeb1c853b463/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Laboratorium": [
+    {
+      "albumName": "Klang",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3e3bd9fbae69f80bedd48d5347245c34/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gloomy Fairytales",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3e3ae924b6603c469bf311c9c98d8f3b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Serpent Memory",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/cd6270b1dc47c7822b65028f96fc14ea/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Nogero",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e949c3d4bcc7e8af5c0c091b33103d7b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Laboratorium",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c280e7a6b637de50b23d317b84c7ce9b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Now",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/639b0aaa1dc3fe26a419fc7f7b47e789/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Anatomy Lesson",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1a8f3426ca37697520a715348badbc66/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Aquarium Live",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6c99d0aa0a624db010cd0277cc9dffee/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Zdrowie Na Budowie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/661342a523bd9b2044560135ea69344d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Diver",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5aad6b83cb38e621b266bb510d94fdf6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Zdrowie na budowie",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0cdb24eb50876d797a78f8ba6a362db6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "No 8",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d80d0ddb59bd9e1f21faad44ddf6ad04/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Blue Light Pilot",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0b87d15a4a98b941dd05498d656144bd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Quasimodo (Polish Jazz vol. 58)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6c66566ceeec6c72cbfabbd8833327a8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Modern Pentathlon (Polish Jazz)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/02ced6f3c87775ce3982c5a9c89aac38/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Mongol": [
+    {
+      "albumName": "Mongòl Greatest Hits",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/745feff48fc6b5a74728058f35465bbf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "The Return",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/09092b684ad4b1662422c4a0296545b6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Chosen by Tengri",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ffe49a9d95942f962d704638d6f6c3b1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Histórias São Canções",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e3fff445625101e3141bebe479e0eb1f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Olhos Vigilantes",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3c3d8a07dc8da3c87af8e08960ed5b57/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Qwaarn": [
+    {
+      "albumName": "My Achievements",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0fd45dd5d3d322bd78c5e080d373ac59/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Aberrations",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b763732d9d3da7f27e95683fafd2d595/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Raminghi": [
+    {
+      "albumName": "...Il lungo cammino dei raminghi",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/727e1f53517800b9ee598bf705cd673c/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Smell of Incense": []
 }
