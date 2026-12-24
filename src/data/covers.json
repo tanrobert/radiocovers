@@ -106,7 +106,24 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2f1eb02818720d3043967e732be4e4be/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Abissi Infiniti": [],
+  "Abissi Infiniti": [
+    {
+      "albumName": "Tras la Noche",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3c482de21490dd31107f4755f179db95/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Renaciendo",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a99960aea5d4caba3b838872f138b904/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Optimismo",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4be6acd4732d4fdd31d013ecfbe3565c/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Brevedad",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/32d23148ff80435756b84f96c7f9156b/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Abraxas (Poland)": [],
   "Abraxis": [
     {
@@ -81562,5 +81579,174 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/727e1f53517800b9ee598bf705cd673c/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Smell of Incense": []
+  "Smell of Incense": [],
+  "Antilabe": [
+    {
+      "albumName": "Anti Alles Aktion (Live)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9beed75cf00509d978d8135d89c96e35/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Alles muss repariert werden",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8cb968b86e1744b8730b3f744ab9c16b/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Antilopen Geldwäsche Sampler 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7454be7e588c68b6133d496c690f26a6/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Adrenochrom",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1d6371fe27f50a58f265df4ec2e469db/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Abbruch Abbruch",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/499fa9014604a7453795137dada71fb5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Anarchie und Alltag + Bonusalbum Atombombe auf Deutschland",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3255e88f704a89ec9d49232680ab2fd2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Anarchie und Alltag (Track by Track)",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3255e88f704a89ec9d49232680ab2fd2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Anarchie und Alltag",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3255e88f704a89ec9d49232680ab2fd2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Abwasser",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f1eec2ae620fd34fe80990f1624ca5d5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Aversion",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f107cc3aa7ed7e778eac9079a0ad283e/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Mystic Siva": [],
+  "Polyphony": [
+    {
+      "albumName": "Lunar Oscillations",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f2627520bab7fb4fcedefad5db6fe6d8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Clive Osgood: Christmas Collection",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/14976abd63f3317f30ca32f14107b9d9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Clive Osgood: English Folksongs",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7c1ef09e51ca0413d731ebce39ceba18/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "American Polyphony: Barber, Copland, Bernstein, R. Thompson",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6c091df1c41818d2db9ff756076554cd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Annual",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ba6983b0d48cd3015e5232190cf96570/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Arvo Pärt: Choral Music",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/ca7d511f65d39024a0cd62f365bf155d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Karl Jenkins: Motets",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/88aa568e4ce5c3e9e1d28b9c928ae519/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Ešenvalds: Passion and Resurrection & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/36273832e9e0db8c7becb56f08b4163a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Handel: Messiah",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4d72d5c599f3ffb80b489510ec4d7600/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Gabriel Jackson: Not No Faceless Angel & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8acabfbb51ede4eb526ae8538f069d61/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Łukaszewski: Via Crucis",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/19d4fc0bb54016ee4e4fcb470df82165/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Poulenc: Gloria & Motets",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b1866f314e82c2f00d2d23c9d5fb09cc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Bruckner: Mass No. 2 in E Minor; Locus iste, Os iusti & Other Motets",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/38228941c1a0d466bdb5c9e6cf1a893d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lauridsen: Nocturnes; Les chansons des roses & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0276fe7fbd58ddf440ec661950d55198/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Whitacre: Cloudburst, Sleep, Lux aurumque & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d808d4fd366d7f6944ef0008e2ded03f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "MacMillan: Seven Last Words from the Cross",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/77c9e94258e6ecd3c4f31446f29ca394/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Lauridsen: O magnum mysterium, Lux aeterna, Ubi caritas & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5b81e0441d26a45eb181bc313c71228d/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "A Christmas Present from Polyphony",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8bd572de34fdc3f5368714308a42e970/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Sir John Tavener: Choral Music",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/063dc4bda6c4f26c1920c57ee98648a8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Pärt: Triodion & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/bb9cbce816f64ab908698d3a13e9bddd/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Walton: Coronation Te Deum; Missa brevis; A Litany & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/805201ec8c8b19b7c81b866f930f84b7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Rutter: Music for Christmas",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/eb45fb49fd6f234f7cf7d77f87246be2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "John Rutter: Gloria & Other Sacred Music",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/86df5c643dac6cd840f30ec305e201ab/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Britten: Sacred & Profane; A.M.D.G; 5 Flower Songs; Choral Dances from Gloriana etc.",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b4f7173b6b20969221339ac458a1fb41/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Cornelius: Die Könige (The 3 Kings) & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f8a171a1f9ab3413e22e57a597b98598/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Pärt: Berliner Messe; Magnificat; Annum per Annum; 7 Antiphons",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5fc139af95119eb3749ab00e5b2db347/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Rutter: Requiem & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/796d18f01fbdae0551e329e60f7c330e/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "O magnum misterium: 20th Century Christmas Carols",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c4b9fc4b8f9de00ba96c21aa75b38f35/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Grainger: Jungle Book & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2c6b2aea4b5271be490e94f19b8bb213/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Grainger & Grieg: At Twilight & Other Choral Works",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/61287b2bd645f040156eb3a08478d668/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Without Introduction",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b05181dd854d115fbaf51dc96a1b108a/1000x1000-000000-80-0-0.jpg"
+    }
+  ]
 }
