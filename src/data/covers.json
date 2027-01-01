@@ -82003,7 +82003,16 @@
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0cc384e4564c941b7e0d1cd334c9bea7/1000x1000-000000-80-0-0.jpg"
     }
   ],
-  "Sonorhc": [],
+  "Sonorhc": [
+    {
+      "albumName": "girl meets world",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/2978607eccaad6f1ca9a6203f876fdd3/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Various",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7324e2f9bdfba1462b4c54cecc438fe1/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
   "Zita Ensemble": [
     {
       "albumName": "Zita Ensemble",
@@ -86209,6 +86218,32 @@
     {
       "albumName": "Bleak House",
       "coverUrl": "https://cdn-images.dzcdn.net/images/cover/77d9b0b979a524fbebdb073cfec9d872/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Flower Time": [
+    {
+      "albumName": "NOELIA Pt.2",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/01a860f93b06ae07c2d6217ae373485f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "NOELIA Pt. 1",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/eb6362109079daac7e12f63f96536d40/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Ophiucus": [
+    {
+      "albumName": "Ophiucus",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d76667bde2998583677fb63cf78dba4a/1000x1000-000000-80-0-0.jpg"
+    }
+  ],
+  "Quasar": [
+    {
+      "albumName": "Curta Temporada",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/89b47cea50c655046d305c61dd61a7cf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "albumName": "Coruja",
+      "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e324d6dfc6be474b9dc6efea69bc47e6/1000x1000-000000-80-0-0.jpg"
     }
   ]
 }
